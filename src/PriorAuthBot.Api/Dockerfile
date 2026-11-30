@@ -23,7 +23,7 @@ RUN dotnet publish src/PriorAuthBot.Api/PriorAuthBot.Api.csproj --configuration 
 # Chiseled: no shell, no package manager, and a non-root user, so a compromised process has very
 # little to work with. The "extra" variant adds ICU and time zone data, which culture-aware string
 # handling and date formatting need.
-FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:cae5b962bfb786606def03d250c6a645cc98839095c89e806e4bd8978a68115b AS final
+FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:c8dd08a50d8ffd19bd8da72edee05a7ac15b486a5b1869cf46fdb370bf1fbc76 AS final
 WORKDIR /app
 COPY --from=build /app ./
 
