@@ -13,7 +13,7 @@ COPY eval/PriorAuthBot.Eval/ eval/PriorAuthBot.Eval/
 RUN dotnet publish eval/PriorAuthBot.Eval/PriorAuthBot.Eval.csproj --configuration Release --runtime linux-x64 \
       --self-contained false --output /repo/eval/bin
 
-FROM mcr.microsoft.com/dotnet/runtime:10.0-noble-chiseled-extra@sha256:b64d614c3c1c440abe6d57f510c5a4cfc0ccd56a9b96f96c1503efe4a7ac3e56 AS final
+FROM mcr.microsoft.com/dotnet/runtime:10.0-noble-chiseled-extra@sha256:b003a2c0159d1791db7c310a90183fa3348d45dec848f665d8bd572ecc701a83 AS final
 
 # The suite finds its data from the repository root, marked by MasteringAI.slnx.
 WORKDIR /repo
